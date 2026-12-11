@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+
+  <!-- LE FAVICON DE TON COMMERCE
+       Ce fichier est une image écrite en texte. Tu peux la modifier ici, dans VS Code.
+       Copie ce fichier dans ton dossier mon-commerce, à côté de index.html. -->
+
+  <!-- 1 · Le fond : un carré aux coins arrondis.
+       Remplace la couleur qui suit fill= par la couleur principale de ta palette. -->
+  <rect width="64" height="64" rx="14" fill="#9C005B"/>
+
+  <!-- 2 · La lettre : remplace le M par l'initiale de ton commerce,
+       et la couleur qui suit fill= par une couleur claire de ta palette. -->
+  <text x="32" y="47" font-family="Georgia, serif" font-size="44" font-weight="bold" text-anchor="middle" fill="#FDF8F2">O</text>
+
+</svg>

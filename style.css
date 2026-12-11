@@ -1,0 +1,382 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  color: black;
+  background-color: #FDD5DC;
+  margin: 0;
+}
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+header {
+  background-color: #BE006E;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+header strong {
+  font-size: 28px;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  background-color: #BE006E;
+  padding: 12px 20px;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 16px;
+}
+
+nav li {
+  flex: 1;
+}
+
+nav a {
+  background-color: #FDD5DC;
+  color: #BE006E;
+  display: block;
+  padding: 14px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.5s;
+}
+
+nav a.actif {
+  background-color: #9C005B;
+  color: white;
+  font-weight: lighter;
+}
+
+nav a :hover {
+  background-color: #FDF8F2;
+  color: #FDD5DC;
+}
+
+a :focus {
+  outline: 4px solid #BE006E;
+  outline-offset: 3px;
+}
+
+
+h1 {
+  font-size: clamp(2rem, 6vw, 50px);
+  margin-top: 0;
+}
+
+h2 {
+  color: #9C005B;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+}
+
+iframe {
+  max-width: 100%;
+}
+
+.presentation img {
+  max-width: 100%;
+  display: block;
+  margin: 0 auto;
+}
+
+.slogan {
+  font-style: italic;
+  font-size: 22px;
+}
+
+.accueil {
+  display: grid;
+  gap: 20px;
+}
+
+.presentation {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 30px;
+  align-items: center;
+}
+
+.presentation img {
+  max-width: 100%;
+}
+
+.logo {
+  width: 280px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.cookies {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.cookies img {
+  width: 220px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  margin: 0;
+}
+
+.cookies ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.cookies li {
+  line-height: 1.5;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #FDD5DC;
+}
+
+.cookies strong {
+  color: #BE006E;
+}
+
+.etiquette {
+  background-color: white;
+  padding: 24px;
+  border: 4px solid #9C005B;
+  margin: 20px;
+  border-radius: 16px;
+}
+
+
+.produits {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.rayon {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.qui-sommes-nous {
+  background-color: white;
+  padding: 20px;
+  border: 3px solid #9C005B;
+  border-radius: 20px;
+  flex: 220px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  margin-bottom: 24px;
+}
+
+.qui-sommes-nous h2 {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.qui-sommes-nous h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.qui-sommes-nous p {
+  margin-bottom: 0;
+}
+
+.carte {
+  background-color: white;
+  padding: 20px;
+  border: 3px solid #9C005B;
+  border-radius: 20px;
+  flex: 220px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  margin-bottom: 24px;
+  transition: all 0.3s;
+}
+
+.carte li {
+  line-height: 1.5;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #FDD5DC;
+}
+
+article.carte:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+.carte img {
+  max-width: 100%;
+  border-radius: 12px;
+  margin-top: 0;
+}
+
+.carte h2 {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.carte h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.carte p {
+  margin-bottom: 0;
+}
+
+.promo {
+  background-color: #FFF0F5;
+  border: 4px solid #BE006E;
+}
+
+.Promotion {
+  position: absolute;
+  top: -12px;
+  right: -12px;
+  padding: 4px 14px;
+  font-size: 14px;
+  font-weight: bold;
+  color: white;
+  background-color: #BE006E;
+  border-radius: 20px;
+}
+
+.prix {
+  color: #BE006E;
+  font-weight: bold;
+  margin-top: auto;
+  padding-top: 16px;
+  align-items: center;
+  gap: 10px;
+}
+
+.ancien-prix {
+  text-decoration: line-through;
+  color: black;
+  font-weight: normal;
+  font-size: 15px;
+}
+
+.nouveau-prix {
+  font-size: 22px;
+}
+
+.reduction {
+  background-color: #BE006E;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.bouton {
+  width: 100%;
+  margin-top: 18px;
+  padding: 14px 34px;
+  background-color: #9C005B;
+  color: #FDF8F2;
+  font-family: inherit;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s;
+  text-decoration: none;
+}
+
+.bouton:hover {
+  background-color: #BE006E;
+}
+
+.champ label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.champ input,
+.champ select,
+.champ textarea {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background-color: #FDF8F2;
+  border: 2px solid #9C005B;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 16px;
+}
+
+.champ input:focus,
+.champ select:focus,
+.champ textarea:focus {
+  outline: 4px solid #BE006E;
+  outline-offset: 3px;
+}
+
+footer {
+  background-color: #9C005B;
+  color: #FDF8F2;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+footer h2 {
+  color: #FDF8F2;
+}
+
+footer a {
+  color: #F5C27D;
+}
+
+@keyframes pulsation {
+  from {
+    transform: scale(1);
+  }
+
+  to {
+    transform: scale(1.12);
+  }
+}
+
+.promo .prix {
+  display: inline-block;
+  animation: pulsation 0.7s infinite alternate;
+}
+
+.promo:hover .prix {
+  animation-play-state: paused;
+}
+
+@media (max-width: 699px) {
+
+  .presentation {
+    grid-template-columns: 1fr;
+  }
+
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Ooh My Cookie</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Horaires d'ouverture, adresse place de la Bascule à Orléans, téléphone et formulaire de contact pour écrire à Ooh My Cookie.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header id="haut">
+    <h1>Ooh My Cookie</h1>
+    <p class="slogan">Vente de Cookies - Cookies artisanaux à Orléans</p>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="Nos-cookies.html">Nos Cookies</a></li>
+        <li><a href="Cookie-XXL.html">Cookie XXL</a></li>
+        <li><a href="contacts.html" class="actif">Contacts</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Nous contacter</h1>
+
+    <section class="carte">
+      <h2>Nos horaires d'ouverture</h2>
+      <ul>
+        <li>Lundi : 13h00 - 18h00</li>
+        <li>Mardi : 12h30 - 18h30</li>
+        <li>Mercredi : 12h30 - 18h30</li>
+        <li>Jeudi : 12h30 - 18h30</li>
+        <li>Vendredi : 12h30 - 18h30</li>
+        <li>Samedi : 13h00 - 19h00</li>
+        <li>Dimanche : Fermée</li>
+      </ul>
+    </section>
+
+    <section class="carte">
+      <h2>Nous écrire</h2>
+      <form action="#" method="get">
+        <p class="champ">
+          <label for="nom">Votre nom *</label>
+          <input type="text" id="nom" name="nom" placeholder="Camille Martin" required>
+        </p>
+
+        <p class="champ">
+          <label for="email">Votre e-mail *</label>
+          <input type="email" id="email" name="email" placeholder="camille@exemple.fr" required>
+        </p>
+
+        <p class="champ">
+          <label for="sujet">Votre demande *</label>
+          <select id="sujet" name="sujet">
+            <option>Question sur les cookies</option>
+            <option>Question sur les cookies XXL</option>
+            <option>Autre demande</option>
+          </select>
+        </p>
+
+        <p class="champ">
+          <label for="message">Votre message *</label>
+          <textarea id="message" name="message" rows="4"></textarea>
+        </p>
+        <button type="submit" class="bouton">Envoyer mon message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <h2>Nous Trouver</h2>
+    <p>
+      13 Pl. de la Bascule, 45100 Orléans<br>
+      Téléphone : <a href="tel:+33783151498">07 83 15 14 98</a><br>
+      E-mail : <a href="mailto:ohmycookie@gmail.com">Nous écrire</a>
+    </p>
+    <p><a href="#haut">Retour en haut</a></p>
+  </footer>
+
+</body>
+
+</html>
